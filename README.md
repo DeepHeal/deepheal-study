@@ -68,7 +68,11 @@ The 18-profile processed release is available at https://doi.org/10.5281/zenodo.
 python scripts/external_validation/verify_hepg2_processed_data.py --release-dir /path/to/downloaded/files
 ```
 
-The expected shapes are 18 by 9,960 aligned proteins, 18 by 194 Average coordinates, 18 by 257 SupCon coordinates and 36 prediction rows. Recovery is 14/18 and 15/18 in an assumed-positive panel; it does not estimate specificity. Full frozen inference is `scripts/external_validation/predict_hepg2_frozen.py` and requires the checkpoint and predictor artifacts listed in `data/README.md`. Raw HepG2 mass-spectrometry data: PRIDE accession PXD085749. The raw files are separate from this processed release.
+The expected shapes are 18 by 9,960 aligned proteins, 18 by 194 Average coordinates, 18 by 257 SupCon coordinates and 36 prediction rows. Recovery is 14/18 and 15/18 in an assumed-positive panel; it does not estimate specificity. Full frozen inference is `scripts/external_validation/predict_hepg2_frozen.py` and requires the checkpoint and predictor artifacts listed in `data/README.md`.
+
+### Raw HepG2 mass-spectrometry data
+
+Raw HepG2 mass-spectrometry data are deposited with PRIDE under accession [PXD085749](https://www.ebi.ac.uk/pride/archive/projects/PXD085749), separately from the public processed-data release described above. The raw deposit is under restricted access during peer review. Editors and reviewers can obtain access through the confidential submission materials or by contacting the corresponding authors.
 
 ## Verification and scope
 
